@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="../css/variables.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/blog.css">
     <link rel="stylesheet" href="../css/responsive.css">
 </head>
 
@@ -211,265 +212,33 @@
 
                 <div class="section-heading">
 
-                    <span class="eyebrow">BIBLIOTECA EDUCATIVA</span>
+                    <span class="eyebrow">NOTÍCIAS E ARTIGOS</span>
 
                     <h2>
                         Explore nossos conteúdos
                     </h2>
 
                     <p>
-                        Confira alguns temas que ajudam a compreender
-                        melhor a doação de sangue e sua importância
-                        para a sociedade.
+                        Confira resumos de notícias sobre doação de sangue
+                        e saúde, com a fonte de cada uma.
                     </p>
 
                 </div>
 
-                <div class="contents-grid">
+                <div class="contents-filters" id="filtros" role="group"
+                    aria-label="Filtrar notícias por categoria"></div>
 
-                    <article class="content-card">
+                <p class="contents-status" id="status-lista" aria-live="polite"></p>
 
-                        <div class="content-card-image content-image-blood"
-                            aria-hidden="true">
-                            🩸
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                DOAÇÃO DE SANGUE
-                            </span>
-
-                            <h3>
-                                Por que doar sangue é tão importante?
-                            </h3>
-
-                            <p>
-                                Entenda como a doação voluntária
-                                contribui para o atendimento de
-                                pacientes que precisam de transfusões.
-                            </p>
-
-                            <a href="como-doar.html" class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <div class="content-card-image content-image-science"
-                            aria-hidden="true">
-                            🔬
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                CONHECIMENTO
-                            </span>
-
-                            <h3>
-                                Conheça os tipos sanguíneos
-                            </h3>
-
-                            <p>
-                                Descubra como funcionam os sistemas ABO
-                                e Rh e por que essas classificações
-                                são importantes.
-                            </p>
-
-                            <a href="tipos-sanguineos.html"
-                                class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <div class="content-card-image content-image-health"
-                            aria-hidden="true">
-                            ❤️
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                SAÚDE E SOLIDARIEDADE
-                            </span>
-
-                            <h3>
-                                Mitos e verdades sobre a doação
-                            </h3>
-
-                            <p>
-                                Conheça algumas dúvidas comuns
-                                e saiba por que buscar informações
-                                confiáveis é tão importante.
-                            </p>
-
-                            <a href="como-doar.html" class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <div class="content-card-image content-image-community"
-                            aria-hidden="true">
-                            🏥
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                INSTITUIÇÕES
-                            </span>
-
-                            <h3>
-                                Como funcionam os hemocentros?
-                            </h3>
-
-                            <p>
-                                Conheça o papel dos serviços de
-                                hemoterapia e sua importância
-                                no atendimento à população.
-                            </p>
-
-                            <a href="hemocentros.html" class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <div class="content-card-image content-image-campaign"
-                            aria-hidden="true">
-                            📢
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                CONSCIENTIZAÇÃO
-                            </span>
-
-                            <h3>
-                                A importância das campanhas de doação
-                            </h3>
-
-                            <p>
-                                Entenda como campanhas educativas
-                                ajudam a mobilizar pessoas e incentivar
-                                a participação voluntária.
-                            </p>
-
-                            <a href="campanhas.html" class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="content-card">
-
-                        <div class="content-card-image content-image-care"
-                            aria-hidden="true">
-                            💧
-                        </div>
-
-                        <div class="content-card-body">
-
-                            <span class="content-category">
-                                PREPARAÇÃO
-                            </span>
-
-                            <h3>
-                                Como se preparar para doar sangue?
-                            </h3>
-
-                            <p>
-                                Conheça alguns cuidados e orientações
-                                importantes antes de comparecer
-                                a um serviço de coleta.
-                            </p>
-
-                            <a href="como-doar.html" class="content-read-more">
-                                Saiba mais →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
+                <div class="contents-grid" id="lista-posts"></div>
 
                 <p class="contents-disclaimer">
-                    Os temas apresentados são conteúdos demonstrativos
-                    do projeto acadêmico. Informações médicas e critérios
+                    Os resumos foram escritos pelo grupo a partir de
+                    notícias publicadas, com a fonte indicada em cada
+                    uma. Informações médicas e critérios
                     para doação devem ser confirmados junto aos
                     profissionais e serviços de saúde autorizados.
                 </p>
-
-            </div>
-
-        </section>
-
-        <!-- Categorias -->
-        <section class="section content-categories-section">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <span class="eyebrow">NAVEGUE POR ASSUNTO</span>
-
-                    <h2>
-                        Categorias de conteúdo
-                    </h2>
-
-                    <p>
-                        Organize sua busca e encontre informações
-                        de acordo com seu interesse.
-                    </p>
-
-                </div>
-
-                <div class="content-categories-grid">
-
-                    <a href="#conteudos-destaque" class="content-category-item">
-                        <span aria-hidden="true">🩸</span>
-                        <strong>Doação de sangue</strong>
-                    </a>
-
-                    <a href="#conteudos-destaque" class="content-category-item">
-                        <span aria-hidden="true">🔬</span>
-                        <strong>Tipos sanguíneos</strong>
-                    </a>
-
-                    <a href="#conteudos-destaque" class="content-category-item">
-                        <span aria-hidden="true">🏥</span>
-                        <strong>Hemocentros</strong>
-                    </a>
-
-                    <a href="#conteudos-destaque" class="content-category-item">
-                        <span aria-hidden="true">📢</span>
-                        <strong>Campanhas</strong>
-                    </a>
-
-                </div>
 
             </div>
 
@@ -588,6 +357,7 @@
     </footer>
 
     <script src="../js/theme.js"></script>
+    <script src="../js/blog.js"></script>
 
 </body>
 </html>

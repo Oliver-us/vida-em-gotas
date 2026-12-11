@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Resumo de notícia sobre doação de sangue e saúde, com comentários."
+    >
+
+    <title>Notícia | Vida em Gotas</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/blog.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon" aria-hidden="true">♥</span>
+                <span>Vida em <strong>Gotas</strong></span>
+            </a>
+
+            <nav class="navigation" aria-label="Navegação principal">
+                <a href="../index.html">Início</a>
+                <a href="como-doar.html">Como doar</a>
+                <a href="tipos-sanguineos.html">Tipos sanguíneos</a>
+                <a href="hemocentros.html">Hemocentros</a>
+                <a href="campanhas.html">Campanhas</a>
+                <a href="conteudos.html" class="active" aria-current="page">Conteúdos</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Ativar tema escuro"
+                    title="Alternar tema"
+                >
+                    ☾
+                </button>
+
+                <a href="login.html" class="btn-login">Entrar</a>
+
+                <a href="cadastro.html" class="btn btn-primary">
+                    Cadastre-se
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section">
+
+            <div class="container post-page">
+
+                <a href="conteudos.html" class="post-back">
+                    ← Voltar aos conteúdos
+                </a>
+
+                <p class="contents-status" id="status-post" aria-live="polite"></p>
+
+                <!-- Notícia (preenchida pelo post.js) -->
+                <article class="post-article" id="post" hidden>
+
+                    <span class="content-category" id="post-categoria"></span>
+
+                    <h1 id="post-titulo"></h1>
+
+                    <p class="post-meta" id="post-meta"></p>
+
+                    <figure class="post-cover" id="post-capa" hidden>
+                        <img id="post-imagem" alt="">
+                        <figcaption id="post-credito"></figcaption>
+                    </figure>
+
+                    <p class="post-text" id="post-texto"></p>
+
+                    <p class="post-source">
+                        <a id="post-link" href="#" target="_blank"
+                            rel="noopener noreferrer" hidden>
+                            Ler a notícia original →
+                        </a>
+                    </p>
+
+                </article>
+
+                <!-- Comentários -->
+                <section class="comments-section" id="comentarios-secao" hidden>
+
+                    <h2>Comentários</h2>
+
+                    <div id="lista-comentarios"></div>
+
+                    <form class="comment-form" id="form-comentario">
+
+                        <h3>Deixe seu comentário</h3>
+
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" maxlength="60" required>
+
+                        <label for="texto">Comentário</label>
+                        <textarea id="texto" rows="4" maxlength="500" required></textarea>
+
+                        <button type="submit" class="btn btn-primary">
+                            Enviar comentário
+                        </button>
+
+                        <p class="form-message" id="msg-form" aria-live="polite"></p>
+
+                    </form>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="../index.html" class="logo footer-logo">
+                    <span class="logo-icon" aria-hidden="true">♥</span>
+                    <span>Vida em <strong>Gotas</strong></span>
+                </a>
+
+                <p>
+                    Uma conexão que pode salvar vidas.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="como-doar.html">Como doar</a>
+                <a href="hemocentros.html">Hemocentros</a>
+                <a href="campanhas.html">Campanhas</a>
+                <a href="conteudos.html">Conteúdos</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 Vida em Gotas. Projeto acadêmico.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/post.js"></script>
+
+</body>
+</html>

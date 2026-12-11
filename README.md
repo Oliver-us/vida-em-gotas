@@ -85,3 +85,25 @@ Os dados pessoais eventualmente tratados deverão observar os princípios e requ
 ## Status
 
 Em desenvolvimento.
+## Blog de notícias (API simulada)
+
+A página de Conteúdos mostra resumos de notícias e permite comentar em cada uma. Os dados ficam em uma API simulada, feita com json-server, na pasta `api-blog`. Ela é separada da API em Python da pasta `api`, usada no login e no cadastro.
+
+### Como rodar a API do blog
+
+É preciso ter o Node.js instalado. No terminal:
+
+```
+cd api-blog
+npm install
+npm start
+```
+
+A API fica em `http://localhost:3000`. Depois é só abrir `pages/conteudos.html` com o Live Server do VS Code.
+
+### Rotas usadas
+
+- `GET /posts`: lista as notícias
+- `GET /posts/1`: mostra uma notícia
+- `GET /comments?postId=1`: lista os comentários de uma notícia
+- `POST /comments`: cria um comentário

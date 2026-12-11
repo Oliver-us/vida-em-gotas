@@ -38,3 +38,4 @@ htmlcov/
 # Builds e distribuições
 dist/
 build/
+*.db

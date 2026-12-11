@@ -1,0 +1,11 @@
+{
+  "name": "api-blog",
+  "version": "1.0.0",
+  "description": "API simulada (json-server) do blog de notícias do Vida em Gotas",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
